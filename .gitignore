@@ -14,7 +14,6 @@
 /coverage
 
 # next.js
-/.next/
 /.next-cli-build/
 /out/
 cli/.build-home/
