@@ -20,6 +20,7 @@
       "js"
     ],
     "instrumentationClientInject": [],
+    "instrumentationInject": [],
     "poweredByHeader": true,
     "compress": true,
     "images": {
@@ -105,7 +106,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Code\\9router",
+    "outputFileTracingRoot": "D:\\Code\\9router-custom",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -189,6 +190,9 @@
       "imgOptMaxInputPixels": 268402689,
       "imgOptSequentialRead": null,
       "imgOptMozjpeg": true,
+      "imgOptSafeMode": {
+        "nextImage": false
+      },
       "isrFlushToDisk": true,
       "workerThreads": false,
       "optimizeCss": false,
@@ -227,14 +231,16 @@
       "staticGenerationMinPagesPerWorker": 25,
       "transitionIndicator": false,
       "gestureTransition": false,
+      "hydrationChangeEvent": false,
+      "prepareNavigation": false,
       "inlineCss": false,
       "useCache": false,
+      "durableUseCacheEntries": true,
       "useCacheStaticRootParamTracking": false,
       "globalNotFound": false,
       "explicitParallelRouteChildren": true,
       "strictRouteMatching": true,
       "browserDebugInfoInTerminal": "warn",
-      "lockDistDir": true,
       "disableResumeDataCacheCompression": false,
       "proxyClientMaxBodySize": 134217728,
       "hideLogsAfterAbort": false,
@@ -250,7 +256,6 @@
         "@xyflow/react",
         "@dnd-kit/core",
         "@dnd-kit/sortable",
-        "material-symbols",
         "marked",
         "lucide-react",
         "date-fns",
@@ -329,6 +334,8 @@
         "react-icons/wi"
       ],
       "turbopackMemoryEvictionMode": "auto",
+      "turbopackGcOptions": {},
+      "turbopackMinifyBeforeChunking": true,
       "useCacheTimeout": 54,
       "instantInsights": {
         "validationLevel": "warning"
@@ -336,7 +343,7 @@
       "trustHostHeader": false,
       "isExperimentalCompile": false
     },
-    "htmlLimitedBots": "[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
+    "htmlLimitedBots": "[\\w-]-Google|Google-[\\w-]|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "serverExternalPackages": [
@@ -350,7 +357,7 @@
       "undici"
     ],
     "turbopack": {
-      "root": "D:\\Code\\9router"
+      "root": "D:\\Code\\9router-custom"
     },
     "outputFileTracingIncludes": {
       "*": [
@@ -362,53 +369,11 @@
         "./gitbook/**/*"
       ]
     },
-    "repoRoot": "D:\\Code\\9router",
+    "repoRoot": "D:\\Code\\9router-custom",
     "distDirRoot": ".next",
-    "supportsImmutableAssets": false,
-    "_originalRewrites": {
-      "beforeFiles": [],
-      "afterFiles": [
-        {
-          "source": "/v1/v1/:path*",
-          "destination": "/api/v1/:path*"
-        },
-        {
-          "source": "/v1/v1",
-          "destination": "/api/v1"
-        },
-        {
-          "source": "/codex/:path*",
-          "destination": "/api/v1/responses"
-        },
-        {
-          "source": "/responses",
-          "destination": "/api/v1/responses"
-        },
-        {
-          "source": "/systemone",
-          "destination": "/api/v1/systemone"
-        },
-        {
-          "source": "/v1beta/:path*",
-          "destination": "/api/v1beta/:path*"
-        },
-        {
-          "source": "/v1beta",
-          "destination": "/api/v1beta"
-        },
-        {
-          "source": "/v1/:path*",
-          "destination": "/api/v1/:path*"
-        },
-        {
-          "source": "/v1",
-          "destination": "/api/v1"
-        }
-      ],
-      "fallback": []
-    }
+    "supportsImmutableAssets": false
   },
-  "appDir": "D:\\Code\\9router",
+  "appDir": "D:\\Code\\9router-custom",
   "relativeAppDir": "",
   "files": [
     ".next\\package.json",
