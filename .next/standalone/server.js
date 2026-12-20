@@ -1,4 +1,20 @@
-/* 9router: force bind on all interfaces for panel proxies */
+/* 9router: load .env + force bind on all interfaces for panel proxies */
+const __9rFs = require("fs"), __9rPath = require("path");
+for (const __9rFile of [".env.local", ".env"]) {
+  try {
+    for (const __9rLine of __9rFs.readFileSync(__9rPath.join(__dirname, __9rFile), "utf8").split(/\r?\n/)) {
+      let __9rS = __9rLine.trim();
+      if (!__9rS || __9rS.startsWith("#")) continue;
+      if (__9rS.startsWith("export ")) __9rS = __9rS.slice(7).trim();
+      const __9rI = __9rS.indexOf("=");
+      if (__9rI <= 0) continue;
+      const __9rK = __9rS.slice(0, __9rI).trim();
+      let __9rV = __9rS.slice(__9rI + 1).trim();
+      if ((__9rV.startsWith('"') && __9rV.endsWith('"')) || (__9rV.startsWith("'") && __9rV.endsWith("'"))) __9rV = __9rV.slice(1, -1);
+      if (__9rK && process.env[__9rK] === undefined) process.env[__9rK] = __9rV;
+    }
+  } catch {}
+}
 process.env.HOSTNAME = "0.0.0.0";
 const path = require('path')
 
